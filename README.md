@@ -1,5 +1,5 @@
 # The Local Media Kit
-This repo contains library assets, screenshots, and the store page description. The game's trailer can be viewed [here](https://www.youtube.com/watch?v=tkwC4mzZG0k), and the description can be found below.
+This repo contains library assets (in the top level directory), screenshots (in the screenshots directory), and the store page description (below). The game's trailer can be viewed [here](https://www.youtube.com/watch?v=tkwC4mzZG0k).
 
 # Store Page Description
 A fast-paced movement game, loosely inspired by Surf and B-Hop. Featuring 5 gamemodes, multiplayer, and a large, playground-like world. Master the movement, and conquer the leaderboards.
