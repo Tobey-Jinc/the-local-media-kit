@@ -15,7 +15,7 @@ A fast-paced movement game, loosely inspired by Surf and B-Hop. Featuring 5 game
 ## Gamemodes
 - **Timed** - 15+ time trials
 - **Orders** - Complete orders and go for the highscore
-- **Zen**] - Relax and practice
+- **Zen** - Relax and practice
 - ...and 2 multiplayer gamemodes
 
 ## Multiplayer
